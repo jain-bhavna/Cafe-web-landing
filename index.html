@@ -25,8 +25,11 @@
                 <p>Freshly roasted beans, warm bakes and a cosy corner to work or unwind. Your neighbourhood cafe, brewed with care.</p>
                 <div class="cta">
                     <a href="#menu" class="btn btn-primary">View Menu</a>
-                    <a href="#contact" class="btn btn-outline">Find Us</a>
                 </div>
+                <form class="newsletter" onsubmit="event.preventDefault(); this.innerHTML = '<p>Thanks for subscribing!</p>';">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
             </div>
             <div class="hero-art">&#9749;</div>
         </section>
