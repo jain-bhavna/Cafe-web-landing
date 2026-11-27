@@ -4,7 +4,7 @@ A responsive single-page landing site for a neighbourhood cafe, built with plain
 
 ## Hero Section
 
-Headline with two buttons: View Menu and Find Us.
+Headline with a grand opening offer badge and two buttons: Order Now and Find Us.
 
 ## Sections
 
