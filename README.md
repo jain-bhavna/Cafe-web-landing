@@ -17,3 +17,7 @@ Headline with a grand opening offer badge, two buttons (Order Now and Find Us) a
 ## How to Run
 
 Open `index.html` in any browser. No build step or dependencies are needed.
+
+## Author
+
+Bhavna Jain
