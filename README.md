@@ -4,7 +4,7 @@ A responsive single-page landing site for a neighbourhood cafe, built with plain
 
 ## Hero Section
 
-Headline with a View Menu button and an email newsletter signup form.
+Headline with a grand opening offer badge, two buttons (Order Now and Find Us) and an email newsletter signup form.
 
 ## Sections
 
